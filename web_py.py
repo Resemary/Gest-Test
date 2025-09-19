@@ -16,14 +16,8 @@ import os
 # Load the trained model
 # ------------------------------
 file_path = "C:/Users/LENOVO 11E/Downloads/New folder/trained_model.sav"
-
-if os.path.exists(file_path):
-    with open(file_path, "rb") as file:
-        loaded_model = pickle.load(trained_model.sav)
-else:
-    st.error(f"Error: File not found at path {file_path}")
-    st.stop()
-
+with open(file_path, "rb") as file:
+    loaded_model = pickle.load(file)
 # ------------------------------
 # Streamlit App
 # ------------------------------
