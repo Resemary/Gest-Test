@@ -15,9 +15,10 @@ import os
 # ------------------------------
 # Load the trained model
 # ------------------------------
-file_path = "C:/Users/LENOVO 11E/Downloads/New folder/trained_model.sav"
-with open(file_path, "rb") as file:
-    loaded_model = pickle.load(file)
+
+# Load the model
+loaded_model = pickle.load(open("C:/Users/LENOVO 11E/Desktop/diabetes_prediction/trained_model.sav", "rb"))
+
 # ------------------------------
 # Streamlit App
 # ------------------------------
